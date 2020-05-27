@@ -7,3 +7,5 @@ Welcome to the cicero-word-add-in wiki!
 2. [Priortization Grid](https://github.com/accordproject/cicero-word-add-in/wiki/Design-Thinking-Workshop:-Priortization-Grid) - 13th May 2020
 
 3. [Experience Based Roadmap](https://github.com/accordproject/cicero-word-add-in/wiki/Design-Thinking-Workshop:-Priortization-Grid) - 22nd May 2020
+
+4. [Storyboarding](https://github.com/accordproject/cicero-word-add-in/wiki/Design-Thinking-Workshop:-Storyboarding) - 26th May 2020
