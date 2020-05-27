@@ -64,3 +64,6 @@ We then further divided the features into three categories:
 * Edit variable data types
 * Detect clauses
 * Find Variable / Clause
+
+#### Roadmap
+![roadmap](https://i.ibb.co/yYJqGFz/image.png)
