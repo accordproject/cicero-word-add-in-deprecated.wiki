@@ -14,7 +14,9 @@
 
 In progress...
 
-# Design
+# Development
+### [Blog](https://github.com/accordproject/cicero-word-add-in/wiki/Blog)
+### Design
 - [Assumptions & Questions](https://github.com/accordproject/cicero-word-add-in/wiki/Design-Thinking-Workshop:-Assumption-&-Questions)
 - [Priortization Grid](https://github.com/accordproject/cicero-word-add-in/wiki/Design-Thinking-Workshop:-Priortization-Grid)
 - [Experience Based Roadmap](https://github.com/accordproject/cicero-word-add-in/wiki/Design-Thinking-Workshop:-Experience-Based-Roadmap)
