@@ -1,5 +1,9 @@
 ### [Home](https://github.com/accordproject/cicero-word-add-in/wiki)
 
+### Development
+- [Design](https://github.com/accordproject/cicero-word-add-in/wiki#design)
+- [Blog](https://github.com/accordproject/cicero-word-add-in/wiki/Blog)
+
 ### [Help](https://github.com/accordproject/cicero-word-add-in/wiki/FAQ-&-Troubleshooting)
 
 * [FAQ & Troubleshooting](https://github.com/accordproject/cicero-word-add-in/wiki/FAQ-&-Troubleshooting)
