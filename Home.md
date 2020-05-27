@@ -5,3 +5,5 @@ Welcome to the cicero-word-add-in wiki!
 1. [Assumptions & Questions](https://github.com/accordproject/cicero-word-add-in/wiki/Design-Thinking-Workshop:-Assumption-&-Questions) - 11th May 2020
 
 2. [Priortization Grid](https://github.com/accordproject/cicero-word-add-in/wiki/Design-Thinking-Workshop:-Priortization-Grid) - 13th May 2020
+
+3. [Experience Based Roadmap](https://github.com/accordproject/cicero-word-add-in/wiki/Design-Thinking-Workshop:-Priortization-Grid) - 22nd May 2020
