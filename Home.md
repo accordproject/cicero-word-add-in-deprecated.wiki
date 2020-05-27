@@ -1,11 +1,31 @@
-Welcome to the cicero-word-add-in wiki!
+<div align="center">
+	<a href="https://www.accordproject.org/">
+		<img src="https://github.com/accordproject/techdocs/blob/master/assets/APLogo.png" alt="Accord Project Logo" width="600" />
+	</a>
+</div>
 
-### Design Thinking Workshops
+---
 
-1. [Assumptions & Questions](https://github.com/accordproject/cicero-word-add-in/wiki/Design-Thinking-Workshop:-Assumption-&-Questions) - 11th May 2020
+# What
 
-2. [Priortization Grid](https://github.com/accordproject/cicero-word-add-in/wiki/Design-Thinking-Workshop:-Priortization-Grid) - 13th May 2020
+**Accord Project Cicero Word Add-In** is a project that attempts to provide users with tools to utilize Accord Project technology in Microsoft Word.
 
-3. [Experience Based Roadmap](https://github.com/accordproject/cicero-word-add-in/wiki/Design-Thinking-Workshop:-Experience-Based-Roadmap) - 22nd May 2020
+# Why
 
-4. [Storyboarding](https://github.com/accordproject/cicero-word-add-in/wiki/Design-Thinking-Workshop:-Storyboarding) - 26th May 2020
+In progress...
+
+# Design
+- [Assumptions & Questions](https://github.com/accordproject/cicero-word-add-in/wiki/Design-Thinking-Workshop:-Assumption-&-Questions)
+- [Priortization Grid](https://github.com/accordproject/cicero-word-add-in/wiki/Design-Thinking-Workshop:-Priortization-Grid)
+- [Experience Based Roadmap](https://github.com/accordproject/cicero-word-add-in/wiki/Design-Thinking-Workshop:-Experience-Based-Roadmap)
+- [Storyboarding](https://github.com/accordproject/cicero-word-add-in/wiki/Design-Thinking-Workshop:-Storyboarding)
+
+# Help
+
+- [FAQ](https://github.com/accordproject/cicero-word-add-in/wiki/FAQ-&-Troubleshooting)
+- [Reporting Issues](https://github.com/accordproject/techdocs/blob/master/CONTRIBUTING.md#issue)
+
+
+# Resources
+
+- [Accord Project Documentation](https://docs.accordproject.org/)
