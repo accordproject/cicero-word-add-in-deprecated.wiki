@@ -21,6 +21,7 @@ In progress...
 - [Priortization Grid](https://github.com/accordproject/cicero-word-add-in/wiki/Design-Thinking-Workshop:-Priortization-Grid)
 - [Experience Based Roadmap](https://github.com/accordproject/cicero-word-add-in/wiki/Design-Thinking-Workshop:-Experience-Based-Roadmap)
 - [Storyboarding](https://github.com/accordproject/cicero-word-add-in/wiki/Design-Thinking-Workshop:-Storyboarding)
+- [Wireframing](https://github.com/accordproject/cicero-word-add-in/wiki/Design-Workshop:-Wireframing)
 
 # Help
 
